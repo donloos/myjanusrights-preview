@@ -1,0 +1,135 @@
+How to add or edit a news post on MyJanusRights.org
+====================================================
+
+You can add News & Updates after the site is on GoDaddy without rebuilding
+the website. You only edit one file: news/posts.json
+
+(If you are not sure how to open File Manager, see the separate GoDaddy
+upload instructions you were sent with this zip.)
+
+What you will edit
+------------------
+In File Manager, open the public_html folder, then the news folder. The
+file to edit is called posts.json. Always download a backup copy of
+posts.json to your computer before you change it. A small typing mistake
+in this file (a missing comma or quote) can hide the entire news list
+and the "Latest updates" section on the home page until the file is
+fixed. If that happens, upload your backup copy to replace the broken
+file.
+
+The list of posts is inside [ square brackets ]. Each post is inside
+{ curly braces }. Posts should be listed with the newest first, but the
+site will also sort them by date.
+
+There are already a few posts in the file:
+
+  • janus-v-afscme-2018 — a real historical item about the 2018 Supreme
+    Court decision, with a link to the Foundation’s page. It is already
+    set to publish (draft is false).
+  • example-placeholder-victory and example-placeholder-people — SAMPLE
+    posts only. They are marked draft: true, so visitors will not see
+    them. They are not real Foundation cases. Replace or delete them
+    before you treat anything on the News page as current news.
+
+Do not invent cases, people, or victories. Only publish updates you can
+stand behind.
+
+How to add a new post
+---------------------
+1. Download a backup of posts.json and keep it somewhere safe.
+
+2. Open posts.json in File Manager (right-click the file and choose
+   Edit). If you are asked about character encoding, leave it as UTF-8
+   and continue.
+
+3. Copy one of the example posts, from the opening { to the matching
+   closing }, including all the lines in between.
+
+4. Paste the copy at the top of the list, just after the first [
+   character. Put a comma after the closing } of your new post so it
+   separates from the next post. (The last post in the list should not
+   have a comma after it.)
+
+5. Change these fields in your new post:
+
+   id        A short unique name, lowercase letters, numbers, and
+             hyphens only. Example: ohio-teacher-resignation-2026
+             This becomes the link:  /news/post/?id=ohio-teacher-resignation-2026
+             Do not reuse an id that is already in the file.
+
+   date      The date of the update, as YYYY-MM-DD.
+             Example: 2026-11-29
+
+   category  Use exactly one of these words (lowercase):
+               victory     a win or successful outcome
+               challenge   a challenge or ongoing problem
+               case        a legal case or court decision
+               people      someone the Foundation helped free from
+                           paying union dues
+
+   draft     Use false when the post is ready for the public.
+             Use true to keep it hidden while you work on it.
+
+   title     Short headline in English (en) and Spanish (es).
+
+   excerpt   One or two sentences for the news list and the home page.
+             English (en) and Spanish (es).
+
+   body      The full text, in English (en) and Spanish (es).
+             You may use simple HTML tags such as <p>, <strong>,
+             <em>, <a href="https://...">, <ul>, <li>, and <blockquote>.
+             Put each paragraph inside <p> ... </p>.
+
+   image     Optional. If you do not have a picture, delete the image
+             line or leave it as "". See “How to add an image” below.
+
+6. Choose Save Changes (or Save), then Close.
+
+7. Visit https://myjanusrights.org/news/ and, if needed, refresh the
+   page (you may need to hold the Shift key while you click Refresh
+   so your browser does not show an old copy). Your new post should
+   appear if draft is false.
+
+How to add an image
+-------------------
+1. In File Manager, open public_html, then news, then images.
+2. Upload your picture there (JPG, PNG, or WebP is fine). Use a short
+   file name with no spaces, such as springfield-settlement.jpg.
+3. In the post, set image to the path starting with /news/images/,
+   for example:  "/news/images/springfield-settlement.jpg"
+4. Save posts.json.
+
+How to unpublish a post
+-----------------------
+• To hide it temporarily, set "draft" to true and save. The post
+  disappears from the public news list and the home page.
+• To remove it entirely, delete that post’s { ... } object. Watch the
+  commas: after you delete a post, there should still be a comma
+  between the posts that remain, and no comma after the last one.
+
+How to preview a draft
+----------------------
+Drafts are hidden from visitors. To check a draft yourself, add
+?preview=1 to the address, for example:
+
+  https://myjanusrights.org/news/?preview=1
+
+  https://myjanusrights.org/news/post/?id=example-placeholder-victory&preview=1
+
+If the news list is blank or missing
+------------------------------------
+The site hides the news list and the home-page “Latest updates”
+section if posts.json cannot be read. That usually means a typo:
+a missing comma, a missing quote, or a curly brace that does not
+match. Put your backup copy back, or check the file at
+https://jsonlint.com (paste the text and look for the error)
+and then save a corrected version.
+
+What you cannot change in File Manager
+--------------------------------------
+News posts are meant to be edited this way. The rest of the site
+(Home, Your Rights, Resign, FAQ, Free Help, About) is compiled in
+advance. Changing those pages in File Manager is not practical.
+To change that wording, the Next.js project has to be rebuilt and
+a new zip uploaded.
+

@@ -1,0 +1,17 @@
+# MyJanusRights static site (Apache / GoDaddy Web Hosting cPanel)
+# Replaces any leftover WordPress rewrite rules in this folder.
+
+DirectoryIndex index.html index.htm
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # If the request is for a real file or folder, serve it as-is.
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Next.js export uses trailing slashes (for example /news/ -> /news/index.html).
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^(.*)$ /$1/ [R=301,L]
+</IfModule>

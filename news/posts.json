@@ -1,0 +1,56 @@
+[
+  {
+    "id": "janus-v-afscme-2018",
+    "date": "2018-06-27",
+    "category": "case",
+    "draft": false,
+    "title": {
+      "en": "Supreme Court rules in Janus v. AFSCME: public employees cannot be forced to pay a union",
+      "es": "La Corte Suprema decide en Janus v. AFSCME: no se puede obligar a los empleados públicos a pagar a un sindicato"
+    },
+    "excerpt": {
+      "en": "On June 27, 2018, the U.S. Supreme Court held that non-union government workers cannot be required to pay union fees as a condition of public employment.",
+      "es": "El 27 de junio de 2018, la Corte Suprema de EE. UU. resolvió que no se puede exigir a los trabajadores gubernamentales no sindicalizados que paguen cuotas sindicales como condición de empleo público."
+    },
+    "body": {
+      "en": "<p>On June 27, 2018, the U.S. Supreme Court ruled in <em>Janus v. AFSCME, Council 31</em>, 585 U.S. 878 (2018), that non-union government workers cannot be required to pay union fees as a condition of working in public service.</p><p>National Right to Work Legal Defense Foundation staff attorney Bill Messenger argued the case before the Court on February 26, 2018, for Illinois state employee Mark Janus.</p><p>The Foundation describes the decision as guaranteeing First Amendment rights of free speech and free association for more than five million public school teachers, first responders, and other government workers.</p><p>Source: <a href=\"https://www.nrtw.org/janus/\">National Right to Work Legal Defense Foundation, “Janus v. AFSCME: A Case to Protect Public Employees’ First Amendment Rights”</a>.</p>",
+      "es": "<p>El 27 de junio de 2018, la Corte Suprema de EE. UU. resolvió en <em>Janus v. AFSCME, Council 31</em>, 585 U.S. 878 (2018), que no se puede exigir a los trabajadores gubernamentales no sindicalizados que paguen cuotas sindicales como condición para trabajar en el servicio público.</p><p>El abogado Bill Messenger, de la National Right to Work Legal Defense Foundation, argumentó el caso ante la Corte el 26 de febrero de 2018 en nombre de Mark Janus, empleado estatal de Illinois.</p><p>La Fundación describe la decisión como una garantía de los derechos de la Primera Enmienda a la libertad de expresión y de asociación para más de cinco millones de maestros de escuelas públicas, personal de emergencia y otros trabajadores del gobierno.</p><p>Fuente: <a href=\"https://www.nrtw.org/janus/\">National Right to Work Legal Defense Foundation, “Janus v. AFSCME: A Case to Protect Public Employees’ First Amendment Rights”</a>.</p>"
+    }
+  },
+  {
+    "id": "example-placeholder-victory",
+    "date": "2026-11-20",
+    "category": "victory",
+    "draft": true,
+    "title": {
+      "en": "EXAMPLE — Replace this before publishing (sample victory)",
+      "es": "EJEMPLO — Reemplace esto antes de publicar (victoria de muestra)"
+    },
+    "excerpt": {
+      "en": "This is a sample news post only. It is not a real Foundation case or victory. Replace or delete it before you publish.",
+      "es": "Esta es solo una noticia de muestra. No es un caso ni una victoria real de la Fundación. Reemplácela o elimínela antes de publicar."
+    },
+    "body": {
+      "en": "<p><strong>Example, replace before publishing.</strong> This placeholder shows how a victory post will look once you add a real update. Do not present it as a real Foundation case, person, or result.</p><p>When you have a real update, copy this entry in posts.json, give it a new id, fill in the English and Spanish title, excerpt, and body, set draft to false, and save the file. No website rebuild is required.</p>",
+      "es": "<p><strong>Ejemplo: reemplace esto antes de publicar.</strong> Este texto de muestra muestra cómo se verá una noticia de victoria cuando agregue una actualización real. No lo presente como un caso, una persona o un resultado real de la Fundación.</p><p>Cuando tenga una actualización real, copie esta entrada en posts.json, asígnele un id nuevo, complete el título, el resumen y el texto en inglés y en español, ponga draft en false y guarde el archivo. No hace falta reconstruir el sitio.</p>"
+    }
+  },
+  {
+    "id": "example-placeholder-people",
+    "date": "2026-11-15",
+    "category": "people",
+    "draft": true,
+    "title": {
+      "en": "EXAMPLE — Replace this before publishing (sample “people helped” post)",
+      "es": "EJEMPLO — Reemplace esto antes de publicar (muestra de “personas ayudadas”)"
+    },
+    "excerpt": {
+      "en": "This is a sample “people helped” post only. The person described here is fictional. Replace or delete it before you publish.",
+      "es": "Esta es solo una muestra de “personas ayudadas”. La persona descrita es ficticia. Reemplácela o elimínela antes de publicar."
+    },
+    "body": {
+      "en": "<p><strong>Example, replace before publishing.</strong> Use this category for updates about people the Foundation has helped free from paying union dues. The story below is invented so you can see the layout — it is not a real person or case.</p><p>Sample wording you would replace: “A public employee asked the Foundation for free help after a resignation letter was ignored. After the Foundation contacted the union and payroll office, dues deductions stopped.”</p><p>When you publish a real account, use only facts you can stand behind, avoid inventing names or case details, and include a short English and Spanish version.</p>",
+      "es": "<p><strong>Ejemplo: reemplace esto antes de publicar.</strong> Use esta categoría para actualizaciones sobre personas a quienes la Fundación ha ayudado a dejar de pagar cuotas sindicales. La historia siguiente es inventada para mostrar el diseño; no se trata de una persona ni de un caso real.</p><p>Texto de muestra que usted reemplazaría: “Un empleado público pidió ayuda gratuita a la Fundación después de que se ignorara su carta de renuncia. Tras el contacto de la Fundación con el sindicato y la oficina de nómina, se detuvieron las deducciones.”</p><p>Cuando publique un relato real, use solo hechos que pueda respaldar, no invente nombres ni detalles del caso, e incluya una versión breve en inglés y en español.</p>"
+    }
+  }
+]
